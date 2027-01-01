@@ -1,0 +1,44 @@
+{
+  "id": "a1-u01-r01",
+  "unitId": "a1-u01",
+  "title": "Première rencontre（初次见面）",
+  "content": "## 在巴黎的语言学校\n\nBonjour ! Je m'appelle Marie Laurent. Je suis française. Je suis professeur de français à Paris.\n\nAujourd'hui, c'est la rentrée. Il y a beaucoup d'étudiants dans la classe. Voici trois personnes :\n\n— **Sophie** : Elle est allemande. Elle a 22 ans. Elle habite à Berlin, mais maintenant elle est à Paris pour étudier le français.\n\n— **Marco** : Il est italien. Il a 25 ans. Il est étudiant en art. Il parle déjà un peu français.\n\n— **Li Wei** : Il est chinois. Il a 20 ans. Il vient d'arriver à Paris. Il est très motivé !\n\n> « Je suis très contente de faire votre connaissance. Bienvenue à tous ! » dit Marie.\n\n— Bonjour madame ! s'exclame Sophie. Je suis enchantée !\n\n— Merci beaucoup, répond Marco.\n\n— Moi aussi, je suis ravi d'être ici, dit Li Wei.",
+  "source": "原创",
+  "wordCount": 142,
+  "difficulty": "A1",
+  "vocabulary": [
+    "a1-u01-w01", "a1-u01-w04", "a1-u01-w05", "a1-u01-w06",
+    "a1-u01-w07", "a1-u01-w10", "a1-u01-w11", "a1-u01-w12"
+  ],
+  "questions": [
+    {
+      "id": "r1-q1",
+      "type": "mcq",
+      "prompt": "Marie Laurent 是做什么工作的？",
+      "options": ["学生", "法语老师", "艺术家", "医生"],
+      "correctIndex": 1
+    },
+    {
+      "id": "r1-q2",
+      "type": "mcq",
+      "prompt": "Sophie 是哪国人？",
+      "options": ["法国人", "意大利人", "德国人", "中国人"],
+      "correctIndex": 2
+    },
+    {
+      "id": "r1-q3",
+      "type": "true-false",
+      "prompt": "Li Wei 是意大利人。",
+      "options": ["正确", "错误"],
+      "correctIndex": 1,
+      "explanationZh": "Li Wei 是中国人（Il est chinois.）。"
+    },
+    {
+      "id": "r1-q4",
+      "type": "mcq",
+      "prompt": "Marco 多大了？",
+      "options": ["20 岁", "22 岁", "25 岁", "30 岁"],
+      "correctIndex": 2
+    }
+  ]
+}

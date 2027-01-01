@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1-u01-g01",
+    "unitId": "a1-u01",
+    "title": "动词 être（是）的变位",
+    "pattern": "je suis / tu es / il-elle-on est / nous sommes / vous êtes / ils-elles sont",
+    "rulesMd": "## 动词 être — 最基础的法语动词\n\n**être** 相当于中文的\"是\"，是法语中使用频率最高的动词之一。它属于**不规则动词**，变化需要逐个记忆。\n\n### 四种主要用法\n\n1. **自我介绍** → Je suis Marie.（我是玛丽。）\n2. **说明国籍** → Il est français.（他是法国人。）\n3. **说明职业** → Vous êtes professeur.（您是老师。）\n4. **描述状态** → Nous sommes fatigués.（我们累了。）\n\n> 📝 **注意**：法语的动词变位非常重要！同一个动词在不同主语后面形式不同，这和中文完全不同。",
+    "examples": [
+      { "fr": "Je suis chinois.", "zh": "我是中国人。" },
+      { "fr": "Tu es très gentil !", "zh": "你真好！" },
+      { "fr": "Il est étudiant.", "zh": "他是学生。" },
+      { "fr": "Nous sommes en retard.", "zh": "我们迟到了。" },
+      { "fr": "Vous êtes madame Martin ?", "zh": "您是马丁夫人吗？" },
+      { "fr": "Ils sont français.", "zh": "他们是法国人。" }
+    ],
+    "caution": "表示职业时，法语中名词前**不加冠词**：Je suis professeur.（✓） ~~Je suis un professeur.~~（×）",
+    "relatedExercises": ["a1-u01-e01", "a1-u01-e02"]
+  },
+  {
+    "id": "a1-u01-g02",
+    "unitId": "a1-u01",
+    "title": "主语人称代词",
+    "pattern": "je / tu / il-elle-on / nous / vous / ils-elles",
+    "rulesMd": "## 主语人称代词 — 法语的\"主语\"\n\n| 人称 | 法语 | 中文 | 用法说明 |\n|---|---|---|---|\n| 第一人称单数 | **je** | 我 | 元音前缩写成 j' |\n| 第二人称单数 | **tu** | 你 | 朋友之间使用 |\n| 第三人称单数（男） | **il** | 他 | 也用于阳性名词 it |\n| 第三人称单数（女） | **elle** | 她 | 也用于阴性名词 it |\n| 泛指人称 | **on** | 我们/人们 | 口语中常用 on 代替 nous |\n| 第一人称复数 | **nous** | 我们 | 正式 |\n| 第二人称复数/敬语 | **vous** | 你们/您 | 单数敬语也用 vous |\n| 第三人称复数（男） | **ils** | 他们 | 含至少一个男性 |\n| 第三人称复数（女） | **elles** | 她们 | 全部女性 |\n\n> 📝 **tu 还是 vous？** 法国人对这个问题非常敏感。对不熟悉的人、长辈、老师、老板一律用 **vous**，只有对朋友、家人和小孩才用 **tu**。",
+    "examples": [
+      { "fr": "Je m'appelle Paul.", "zh": "我叫保罗。" },
+      { "fr": "Tu es chinois ?", "zh": "你是中国人吗？" },
+      { "fr": "Elle est française.", "zh": "她是法国人。" },
+      { "fr": "On y va ?", "zh": "我们走吧？" }
+    ],
+    "relatedExercises": ["a1-u01-e03"]
+  },
+  {
+    "id": "a1-u01-g03",
+    "unitId": "a1-u01",
+    "title": "定冠词 le / la / les / l'",
+    "pattern": "le + 阳性名词 / la + 阴性名词 / l' + 元音开头 / les + 复数",
+    "rulesMd": "## 定冠词 — 相当于英语的 \"the\"\n\n法语的名词前几乎总是需要冠词，这与中文不同。\n\n| 冠词 | 用法 | 示例 |\n|---|---|---|\n| **le** | 阳性单数 | le livre（这本书） |\n| **la** | 阴性单数 | la table（这张桌子） |\n| **l'** | 元音/h开头单数 | l'ami（这位朋友） |\n| **les** | 复数 | les étudiants（这些学生） |\n\n> 📝 每个法语名词都有阴阳性，必须和冠词一起记。建议记单词时记 **le + 名词** 或 **la + 名词**。",
+    "examples": [
+      { "fr": "Le livre est sur la table.", "zh": "书在桌子上。" },
+      { "fr": "La porte est ouverte.", "zh": "门开着。" },
+      { "fr": "L'école est grande.", "zh": "学校很大。" },
+      { "fr": "Les enfants sont contents.", "zh": "孩子们很高兴。" }
+    ],
+    "relatedExercises": ["a1-u01-e04"]
+  }
+]

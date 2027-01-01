@@ -1,0 +1,45 @@
+{
+  "id": "a1-u01-l01",
+  "unitId": "a1-u01",
+  "title": "Dans la rue（在街上）",
+  "description": "听一段街头的简短对话，两位朋友互相问候。",
+  "audioSrc": "/audio/a1/u01/listening-01.mp3",
+  "transcript": "— Salut, Paul ! Ça va ?\n— Salut, Marie ! Oui, ça va bien, merci. Et toi ?\n— Ça va, merci ! Tu es avec ton ami ?\n— Oui, je te présente Thomas. Il est français.\n— Bonjour Thomas, enchantée !\n— Bonjour Marie, enchanté aussi. Vous habitez à Paris ?\n— Oui, j'habite à Paris depuis trois ans.\n— Ah, très bien ! Bon, à bientôt !\n— Au revoir !",
+  "duration": 45,
+  "questions": [
+    {
+      "id": "l1-q1",
+      "prompt": "对话中有几个人？",
+      "options": ["2 人", "3 人", "4 人", "5 人"],
+      "correctIndex": 1
+    },
+    {
+      "id": "l1-q2",
+      "prompt": "Paul 感觉怎么样？",
+      "options": ["不太好", "很好", "很累", "很忙"],
+      "correctIndex": 1
+    },
+    {
+      "id": "l1-q3",
+      "prompt": "Thomas 是哪国人？",
+      "options": ["中国人", "德国人", "法国人", "英国人"],
+      "correctIndex": 2,
+      "cueAt": 12
+    },
+    {
+      "id": "l1-q4",
+      "prompt": "Marie 在巴黎住了多久？",
+      "options": ["三个月", "一年", "三年", "五年"],
+      "correctIndex": 2,
+      "cueAt": 25
+    }
+  ],
+  "dictation": {
+    "segments": [
+      { "text": "Salut, Paul ! Ça va ?", "start": 0, "end": 3 },
+      { "text": "Oui, ça va bien, merci.", "start": 3, "end": 6 },
+      { "text": "Je te présente Thomas.", "start": 8, "end": 11 },
+      { "text": "Bonjour Thomas, enchantée !", "start": 11, "end": 14 }
+    ]
+  }
+}

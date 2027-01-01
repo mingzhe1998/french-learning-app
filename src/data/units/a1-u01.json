@@ -1,0 +1,19 @@
+{
+  "id": "a1-u01",
+  "level": "a1",
+  "number": 1,
+  "themeFr": "Bonjour ! Se présenter",
+  "themeZh": "你好！自我介绍与打招呼",
+  "canDo": [
+    "能用基本问候语打招呼",
+    "能介绍自己的名字和国籍",
+    "能用 je suis / je m'appelle 做简单自我介绍",
+    "能询问对方姓名和基本情况"
+  ],
+  "phonetique": "法语字母表与基本发音规则",
+  "culture": {
+    "title": "法国的问候礼仪 — La bise",
+    "content": "在法国，朋友之间见面时通常会行**贴面礼**（la bise）。根据不同地区，贴面次数从 2 次到 4 次不等。在正式场合，握手（serrer la main）更为常见。对于初次见面或商务场合，使用 **Bonjour**（您好）加上对方的姓和称谓（Monsieur/Madame）是得体的做法。\n\n> 💡 小贴士：对不熟悉的人用 **vous**（您），对朋友用 **tu**（你）。"
+  },
+  "grammarIds": ["a1-u01-g01", "a1-u01-g02", "a1-u01-g03"]
+}

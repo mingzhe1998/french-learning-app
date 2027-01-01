@@ -1,0 +1,84 @@
+[
+  {
+    "id": "a1-u01-e01",
+    "unitId": "a1-u01",
+    "type": "fill-blank",
+    "instructionsZh": "用动词 être 的正确形式填空",
+    "text": "Bonjour ! Je {{1}} Marie. Tu {{2}} Paul ? Vous {{3}} français ? Oui, nous {{4}} français.",
+    "blanks": [
+      { "marker": "{{1}}", "answers": ["suis"], "hint": "être 的第一人称" },
+      { "marker": "{{2}}", "answers": ["es"], "hint": "être 的第二人称单数" },
+      { "marker": "{{3}}", "answers": ["êtes"], "hint": "être 的第二人称复数/敬语" },
+      { "marker": "{{4}}", "answers": ["sommes"], "hint": "être 的第一人称复数" }
+    ],
+    "tags": ["grammar:être"],
+    "xp": 10
+  },
+  {
+    "id": "a1-u01-e02",
+    "unitId": "a1-u01",
+    "type": "mcq",
+    "instructionsZh": "选择正确的 être 变位形式",
+    "prompt": "Elle ___ chinoise.",
+    "options": ["est", "es", "suis", "sont"],
+    "correctIndex": 0,
+    "explanationZh": "Elle（她）是第三人称单数，être 的第三人称单数变位是 est。",
+    "tags": ["grammar:être"],
+    "xp": 5
+  },
+  {
+    "id": "a1-u01-e03",
+    "unitId": "a1-u01",
+    "type": "matching",
+    "instructionsZh": "将法语主语代词与中文对应含义配对",
+    "pairs": [
+      { "left": "je", "right": "我" },
+      { "left": "tu", "right": "你" },
+      { "left": "il", "right": "他" },
+      { "left": "nous", "right": "我们" },
+      { "left": "vous", "right": "您/你们" },
+      { "left": "elles", "right": "她们" }
+    ],
+    "tags": ["grammar:pronouns"],
+    "xp": 10
+  },
+  {
+    "id": "a1-u01-e04",
+    "unitId": "a1-u01",
+    "type": "mcq",
+    "instructionsZh": "选择合适的定冠词",
+    "prompt": "___ ami de Paul est gentil.（保罗的朋友很好。）",
+    "options": ["Le", "La", "L'", "Les"],
+    "correctIndex": 2,
+    "explanationZh": "ami 以元音 a 开头，定冠词需省略为 l'。",
+    "tags": ["grammar:articles"],
+    "xp": 5
+  },
+  {
+    "id": "a1-u01-e05",
+    "unitId": "a1-u01",
+    "type": "typing",
+    "instructionsZh": "将以下中文翻译成法语",
+    "direction": "zh2fr",
+    "prompt": "你好，我叫王明，我是中国人。",
+    "acceptedAnswers": [
+      "bonjour je m'appelle wang ming je suis chinois",
+      "bonjour je m'appelle wang ming je suis chinoise",
+      "bonjour je suis wang ming je suis chinois",
+      "bonjour je suis wang ming je suis chinoise"
+    ],
+    "tags": ["vocab:greeting", "vocab:self-intro"],
+    "xp": 15
+  },
+  {
+    "id": "a1-u01-e06",
+    "unitId": "a1-u01",
+    "type": "true-false",
+    "instructionsZh": "判断以下说法是否正确",
+    "statement": "法语中，对朋友和对老师都可以用 tu。",
+    "correctAnswer": false,
+    "explanationZh": "对老师应该用 vous（敬语），tu 只用于朋友和家人。",
+    "tags": ["culture", "grammar:pronouns"],
+    "xp": 5
+  }
+]

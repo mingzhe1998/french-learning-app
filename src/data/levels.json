@@ -1,0 +1,28 @@
+{
+  "levels": [
+    {
+      "id": "a1",
+      "titleZh": "初级 A1",
+      "titleFr": "Niveau A1 — Débutant",
+      "color": "#67C23A",
+      "unitCount": 12,
+      "description": "零基础入门，学习日常基本表达。掌握 être/avoir, -er 动词变位，现在时、复合过去时等基础语法。"
+    },
+    {
+      "id": "a2",
+      "titleZh": "进阶 A2",
+      "titleFr": "Niveau A2 — Élémentaire",
+      "color": "#409EFF",
+      "unitCount": 12,
+      "description": "巩固基础，学习更复杂的时态（未完成过去时、简单将来时），掌握代词系统和关系从句。"
+    },
+    {
+      "id": "b1",
+      "titleZh": "中级 B1",
+      "titleFr": "Niveau B1 — Intermédiaire",
+      "color": "#E6A23C",
+      "unitCount": 12,
+      "description": "提升流利度，学习虚拟式、条件式、过去完成时，能够就抽象话题进行讨论。"
+    }
+  ]
+}

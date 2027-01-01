@@ -1,0 +1,248 @@
+[
+  {
+    "id": "a1-u01-w01",
+    "word": "bonjour",
+    "pos": "expr",
+    "translation": "你好 / 您好",
+    "example": "Bonjour, comment allez-vous ?",
+    "exampleZh": "您好，您最近怎么样？",
+    "audio": "/audio/a1/u01/word-01.mp3",
+    "category": "问候"
+  },
+  {
+    "id": "a1-u01-w02",
+    "word": "salut",
+    "pos": "expr",
+    "translation": "嗨 / 你好（非正式）",
+    "example": "Salut, ça va ?",
+    "exampleZh": "嗨，还好吗？",
+    "audio": "/audio/a1/u01/word-02.mp3",
+    "category": "问候"
+  },
+  {
+    "id": "a1-u01-w03",
+    "word": "au revoir",
+    "pos": "expr",
+    "translation": "再见",
+    "example": "Au revoir, à demain !",
+    "exampleZh": "再见，明天见！",
+    "audio": "/audio/a1/u01/word-03.mp3",
+    "category": "问候"
+  },
+  {
+    "id": "a1-u01-w04",
+    "word": "je m'appelle",
+    "pos": "expr",
+    "translation": "我叫...",
+    "example": "Je m'appelle Marie.",
+    "exampleZh": "我叫玛丽。",
+    "audio": "/audio/a1/u01/word-04.mp3",
+    "category": "自我介绍"
+  },
+  {
+    "id": "a1-u01-w05",
+    "word": "je suis",
+    "pos": "expr",
+    "translation": "我是...",
+    "example": "Je suis étudiant.",
+    "exampleZh": "我是学生。",
+    "audio": "/audio/a1/u01/word-05.mp3",
+    "category": "自我介绍"
+  },
+  {
+    "id": "a1-u01-w06",
+    "word": "monsieur",
+    "pos": "n.m",
+    "translation": "先生",
+    "example": "Bonjour, monsieur Dupont.",
+    "exampleZh": "您好，杜邦先生。",
+    "audio": "/audio/a1/u01/word-06.mp3",
+    "category": "称谓",
+    "gender": "m"
+  },
+  {
+    "id": "a1-u01-w07",
+    "word": "madame",
+    "pos": "n.f",
+    "translation": "女士 / 夫人",
+    "example": "Bonsoir, madame Martin.",
+    "exampleZh": "晚上好，马丁夫人。",
+    "audio": "/audio/a1/u01/word-07.mp3",
+    "category": "称谓",
+    "gender": "f"
+  },
+  {
+    "id": "a1-u01-w08",
+    "word": "mademoiselle",
+    "pos": "n.f",
+    "translation": "小姐（未婚年轻女性）",
+    "example": "Mademoiselle, vous êtes française ?",
+    "exampleZh": "小姐，您是法国人吗？",
+    "audio": "/audio/a1/u01/word-08.mp3",
+    "category": "称谓",
+    "gender": "f"
+  },
+  {
+    "id": "a1-u01-w09",
+    "word": "comment",
+    "pos": "adv",
+    "translation": "怎么 / 怎样",
+    "example": "Comment tu t'appelles ?",
+    "exampleZh": "你叫什么名字？",
+    "audio": "/audio/a1/u01/word-09.mp3",
+    "category": "疑问词"
+  },
+  {
+    "id": "a1-u01-w10",
+    "word": "français",
+    "pos": "adj",
+    "translation": "法国的 / 法国人",
+    "example": "Il est français.",
+    "exampleZh": "他是法国人。",
+    "audio": "/audio/a1/u01/word-10.mp3",
+    "category": "国籍"
+  },
+  {
+    "id": "a1-u01-w11",
+    "word": "chinois",
+    "pos": "adj",
+    "translation": "中国的 / 中国人",
+    "example": "Elle est chinoise.",
+    "exampleZh": "她是中国人。",
+    "audio": "/audio/a1/u01/word-11.mp3",
+    "category": "国籍"
+  },
+  {
+    "id": "a1-u01-w12",
+    "word": "enchanté",
+    "pos": "adj",
+    "translation": "很高兴认识你",
+    "example": "Enchanté de faire votre connaissance.",
+    "exampleZh": "很高兴认识您。",
+    "audio": "/audio/a1/u01/word-12.mp3",
+    "category": "问候"
+  },
+  {
+    "id": "a1-u01-w13",
+    "word": "s'appeler",
+    "pos": "v",
+    "translation": "名叫...",
+    "example": "Comment vous appelez-vous ?",
+    "exampleZh": "您叫什么名字？",
+    "audio": "/audio/a1/u01/word-13.mp3",
+    "category": "自我介绍"
+  },
+  {
+    "id": "a1-u01-w14",
+    "word": "être",
+    "pos": "v",
+    "translation": "是",
+    "example": "Nous sommes étudiants.",
+    "exampleZh": "我们是学生。",
+    "audio": "/audio/a1/u01/word-14.mp3",
+    "category": "自我介绍"
+  },
+  {
+    "id": "a1-u01-w15",
+    "word": "oui",
+    "pos": "adv",
+    "translation": "是 / 对",
+    "example": "— Tu es français ? — Oui !",
+    "exampleZh": "— 你是法国人吗？ — 是的！",
+    "audio": "/audio/a1/u01/word-15.mp3",
+    "category": "基本表达"
+  },
+  {
+    "id": "a1-u01-w16",
+    "word": "non",
+    "pos": "adv",
+    "translation": "不 / 不是",
+    "example": "Non, je ne suis pas français.",
+    "exampleZh": "不，我不是法国人。",
+    "audio": "/audio/a1/u01/word-16.mp3",
+    "category": "基本表达"
+  },
+  {
+    "id": "a1-u01-w17",
+    "word": "bonsoir",
+    "pos": "expr",
+    "translation": "晚上好",
+    "example": "Bonsoir, tout le monde !",
+    "exampleZh": "大家晚上好！",
+    "audio": "/audio/a1/u01/word-17.mp3",
+    "category": "问候"
+  },
+  {
+    "id": "a1-u01-w18",
+    "word": "bienvenue",
+    "pos": "expr",
+    "translation": "欢迎",
+    "example": "Bienvenue à Paris !",
+    "exampleZh": "欢迎来到巴黎！",
+    "audio": "/audio/a1/u01/word-18.mp3",
+    "category": "问候"
+  },
+  {
+    "id": "a1-u01-w19",
+    "word": "le prénom",
+    "pos": "n.m",
+    "translation": "名字",
+    "example": "Quel est votre prénom ?",
+    "exampleZh": "您的名字是什么？",
+    "audio": "/audio/a1/u01/word-19.mp3",
+    "category": "自我介绍",
+    "gender": "m"
+  },
+  {
+    "id": "a1-u01-w20",
+    "word": "le nom",
+    "pos": "n.m",
+    "translation": "姓氏",
+    "example": "Mon nom de famille est Wang.",
+    "exampleZh": "我的姓是王。",
+    "audio": "/audio/a1/u01/word-20.mp3",
+    "category": "自我介绍",
+    "gender": "m"
+  },
+  {
+    "id": "a1-u01-w21",
+    "word": "la nationalité",
+    "pos": "n.f",
+    "translation": "国籍",
+    "example": "Quelle est votre nationalité ?",
+    "exampleZh": "您的国籍是什么？",
+    "audio": "/audio/a1/u01/word-21.mp3",
+    "category": "国籍",
+    "gender": "f"
+  },
+  {
+    "id": "a1-u01-w22",
+    "word": "habiter",
+    "pos": "v",
+    "translation": "居住",
+    "example": "J'habite à Shanghai.",
+    "exampleZh": "我住在上海。",
+    "audio": "/audio/a1/u01/word-22.mp3",
+    "category": "自我介绍"
+  },
+  {
+    "id": "a1-u01-w23",
+    "word": "ça va",
+    "pos": "expr",
+    "translation": "还好 / 还行",
+    "example": "— Ça va ? — Ça va bien, merci !",
+    "exampleZh": "— 还好吗？ — 很好，谢谢！",
+    "audio": "/audio/a1/u01/word-23.mp3",
+    "category": "问候"
+  },
+  {
+    "id": "a1-u01-w24",
+    "word": "merci",
+    "pos": "expr",
+    "translation": "谢谢",
+    "example": "Merci beaucoup !",
+    "exampleZh": "非常感谢！",
+    "audio": "/audio/a1/u01/word-24.mp3",
+    "category": "基本表达"
+  }
+]

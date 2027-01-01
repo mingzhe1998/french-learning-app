@@ -1,0 +1,238 @@
+/* ============================================================
+   FLE 法语学习 — Global Styles
+   ============================================================ */
+
+/* ---- CSS Variables ---- */
+:root {
+  --color-primary: #409EFF;
+  --color-success: #67C23A;
+  --color-warning: #E6A23C;
+  --color-danger: #F56C6C;
+  --color-info: #909399;
+
+  --color-a1: #67C23A;
+  --color-a2: #409EFF;
+  --color-b1: #E6A23C;
+
+  --font-fr: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-zh: 'Microsoft YaHei', '微软雅黑', 'PingFang SC', sans-serif;
+
+  --header-height: 56px;
+  --player-bar-height: 56px;
+  --bottom-nav-height: 56px;
+  --side-nav-width: 200px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --radius: 8px;
+}
+
+/* ---- Reset ---- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: var(--font-zh);
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  background: #f5f7fa;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+/* ---- French Text ---- */
+.fr-text {
+  font-family: var(--font-fr);
+  font-style: italic;
+}
+
+/* ---- Layout ---- */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.app-main {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: var(--player-bar-height);
+}
+
+.page-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* ---- Card ---- */
+.fle-card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 20px;
+  transition: box-shadow 0.2s;
+}
+
+.fle-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* ---- Progress Ring ---- */
+.progress-ring {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.progress-ring__text {
+  position: absolute;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #666;
+}
+
+/* ---- Audio Button ---- */
+.audio-btn {
+  cursor: pointer;
+  color: var(--color-primary);
+  font-size: 1.25rem;
+  transition: transform 0.15s;
+}
+.audio-btn:hover {
+  transform: scale(1.15);
+}
+.audio-btn.playing {
+  color: var(--color-success);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* ---- Vocab Table ---- */
+.vocab-table .el-table__header th {
+  background: #f0f2f5;
+}
+
+/* ---- Flashcard ---- */
+.flashcard-container {
+  perspective: 1000px;
+}
+
+.flashcard {
+  width: 100%;
+  max-width: 400px;
+  min-height: 240px;
+  margin: 0 auto;
+  cursor: pointer;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.5s;
+}
+
+.flashcard.flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard__face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background: #fff;
+}
+
+.flashcard__back {
+  transform: rotateY(180deg);
+  background: #f8f9ff;
+}
+
+/* ---- Mobile Bottom Nav ---- */
+.mobile-bottom-nav {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .mobile-bottom-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: var(--bottom-nav-height);
+    background: #fff;
+    border-top: 1px solid #eee;
+    z-index: 100;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+
+  .page-container {
+    padding: 12px;
+    padding-bottom: calc(var(--player-bar-height) + var(--bottom-nav-height) + 12px);
+  }
+
+  .desktop-only {
+    display: none !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .mobile-only {
+    display: none !important;
+  }
+}
+
+/* ---- Audio Player Bar ---- */
+.audio-player-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--player-bar-height);
+  background: #fff;
+  border-top: 1px solid #eee;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+}
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
